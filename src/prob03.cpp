@@ -2,12 +2,13 @@
 
 #include <algorithm>
 #include <fstream>
+#include <iterator>
 #include <string>
 #include <unordered_set>
 #include <set>
 #include <vector>
 
-int part1() {
+int prob03_1() {
 	std::fstream fs("input/prob03.txt");
 	int sum = 0;
 	while(fs.good()) {
@@ -41,7 +42,7 @@ int part1() {
 	return sum;
 }
 
-int part2() {
+int prob03_2() {
 	std::fstream fs("input/prob03.txt");
 	std::vector<std::set<char>> sets;
 	int sum = 0;

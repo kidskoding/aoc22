@@ -1,13 +1,14 @@
 #include "prob11.h"
+#include <algorithm>
 #include <fstream>
+#include <functional>
 #include <map>
 #include <stdexcept>
 #include <string>
 #include <vector>
 #include <cstddef>
-#include <print>
 
-int part1() {
+int prob11_1() {
     std::fstream fs("./input/prob11.txt");
 	
     std::map<int, std::vector<int>> map;
@@ -127,6 +128,6 @@ int part1() {
     return counts[0] * counts[1];
 }
 
-int part2() {
+int prob11_2() {
 
 }

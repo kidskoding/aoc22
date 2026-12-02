@@ -1,9 +1,11 @@
 #include <algorithm>
 #include <cstddef>
 #include <fstream>
+#include <string>
+#include <vector>
 #include "prob08.h"
 
-int part1() {
+int prob08_1() {
 	std::fstream fs("./input/prob08.txt");
     std::vector<std::vector<int>> grid;
     std::string line;
@@ -27,7 +29,7 @@ int part1() {
     return count;
 }
 
-int part2() {
+int prob08_2() {
     std::fstream fs("./input/prob08.txt");
     std::vector<std::vector<int>> grid;
     std::string line;

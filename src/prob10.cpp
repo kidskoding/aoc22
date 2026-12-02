@@ -3,7 +3,7 @@
 #include <string>
 #include <vector>
 
-int part1() {
+int prob10_1() {
 	std::fstream fs("./input/prob10.txt");
 	std::string line;
 	int x = 1;
@@ -28,7 +28,7 @@ int part1() {
 	return sum;
 }
 
-std::string part2() {
+std::string prob10_2() {
 	std::fstream fs("./input/prob10.txt");
 	std::string line;
 	int x = 1;

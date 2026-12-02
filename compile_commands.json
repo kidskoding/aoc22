@@ -1,135 +1,61 @@
 [
-  {
-    "arguments": [
-      "/usr/bin/clang++",
-      "-std=c++20",
-      "-Wall",
-      "-Wextra",
-      "-pedantic",
-      "-O2",
-      "-g",
-      "-Iinclude",
-      "-c",
-      "-o",
-      "build/obj/main.o",
-      "src/main.cpp"
-    ],
-    "directory": "/Users/anirudh/code-playgrounds/aoc/aoc-2022",
-    "file": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/src/main.cpp",
-    "output": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/build/obj/main.o"
-  },
-  {
-    "arguments": [
-      "/usr/bin/clang++",
-      "-std=c++20",
-      "-Wall",
-      "-Wextra",
-      "-pedantic",
-      "-O2",
-      "-g",
-      "-Iinclude",
-      "-c",
-      "-o",
-      "build/obj/prob00.o",
-      "src/prob00.cpp"
-    ],
-    "directory": "/Users/anirudh/code-playgrounds/aoc/aoc-2022",
-    "file": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/src/prob00.cpp",
-    "output": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/build/obj/prob00.o"
-  },
-  {
-    "arguments": [
-      "/usr/bin/clang++",
-      "-std=c++20",
-      "-Wall",
-      "-Wextra",
-      "-pedantic",
-      "-O2",
-      "-g",
-      "-Iinclude",
-      "-c",
-      "-o",
-      "build/obj/prob01.o",
-      "src/prob01.cpp"
-    ],
-    "directory": "/Users/anirudh/code-playgrounds/aoc/aoc-2022",
-    "file": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/src/prob01.cpp",
-    "output": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/build/obj/prob01.o"
-  },
-  {
-    "arguments": [
-      "/usr/bin/clang++",
-      "-std=c++20",
-      "-Wall",
-      "-Wextra",
-      "-pedantic",
-      "-O2",
-      "-g",
-      "-Iinclude",
-      "-c",
-      "-o",
-      "build/obj/prob02.o",
-      "src/prob02.cpp"
-    ],
-    "directory": "/Users/anirudh/code-playgrounds/aoc/aoc-2022",
-    "file": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/src/prob02.cpp",
-    "output": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/build/obj/prob02.o"
-  },
-  {
-    "arguments": [
-      "/usr/bin/clang++",
-      "-std=c++20",
-      "-Wall",
-      "-Wextra",
-      "-pedantic",
-      "-O2",
-      "-g",
-      "-Iinclude",
-      "-c",
-      "-o",
-      "build/obj/prob03.o",
-      "src/prob03.cpp"
-    ],
-    "directory": "/Users/anirudh/code-playgrounds/aoc/aoc-2022",
-    "file": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/src/prob03.cpp",
-    "output": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/build/obj/prob03.o"
-  },
-  {
-    "arguments": [
-      "/usr/bin/clang++",
-      "-std=c++20",
-      "-Wall",
-      "-Wextra",
-      "-pedantic",
-      "-O2",
-      "-g",
-      "-Iinclude",
-      "-c",
-      "-o",
-      "build/obj/prob04.o",
-      "src/prob04.cpp"
-    ],
-    "directory": "/Users/anirudh/code-playgrounds/aoc/aoc-2022",
-    "file": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/src/prob04.cpp",
-    "output": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/build/obj/prob04.o"
-  },
-  {
-    "arguments": [
-      "/usr/bin/clang++",
-      "-std=c++20",
-      "-Wall",
-      "-Wextra",
-      "-pedantic",
-      "-O2",
-      "-g",
-      "-Iinclude",
-      "-c",
-      "-o",
-      "build/obj/prob05.o",
-      "src/prob05.cpp"
-    ],
-    "directory": "/Users/anirudh/code-playgrounds/aoc/aoc-2022",
-    "file": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/src/prob05.cpp",
-    "output": "/Users/anirudh/code-playgrounds/aoc/aoc-2022/build/obj/prob05.o"
-  }
-]
+{
+  "directory": "/home/kidskoding/uiuc/aoc/aoc22",
+  "arguments": ["/etc/profiles/per-user/kidskoding/bin/clang++", "-c", "-Qunused-arguments", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-Wall", "-Wextra", "-Wpedantic", "-O3", "-std=c++20", "-Iinclude", "-DNDEBUG", "-o", "build/.objs/aoc22/linux/x86_64/release/src/prob10.cpp.o", "src/prob10.cpp"],
+  "file": "src/prob10.cpp"
+},
+{
+  "directory": "/home/kidskoding/uiuc/aoc/aoc22",
+  "arguments": ["/etc/profiles/per-user/kidskoding/bin/clang++", "-c", "-Qunused-arguments", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-Wall", "-Wextra", "-Wpedantic", "-O3", "-std=c++20", "-Iinclude", "-DNDEBUG", "-o", "build/.objs/aoc22/linux/x86_64/release/src/main.cpp.o", "src/main.cpp"],
+  "file": "src/main.cpp"
+},
+{
+  "directory": "/home/kidskoding/uiuc/aoc/aoc22",
+  "arguments": ["/etc/profiles/per-user/kidskoding/bin/clang++", "-c", "-Qunused-arguments", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-Wall", "-Wextra", "-Wpedantic", "-O3", "-std=c++20", "-Iinclude", "-DNDEBUG", "-o", "build/.objs/aoc22/linux/x86_64/release/src/prob01.cpp.o", "src/prob01.cpp"],
+  "file": "src/prob01.cpp"
+},
+{
+  "directory": "/home/kidskoding/uiuc/aoc/aoc22",
+  "arguments": ["/etc/profiles/per-user/kidskoding/bin/clang++", "-c", "-Qunused-arguments", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-Wall", "-Wextra", "-Wpedantic", "-O3", "-std=c++20", "-Iinclude", "-DNDEBUG", "-o", "build/.objs/aoc22/linux/x86_64/release/src/prob02.cpp.o", "src/prob02.cpp"],
+  "file": "src/prob02.cpp"
+},
+{
+  "directory": "/home/kidskoding/uiuc/aoc/aoc22",
+  "arguments": ["/etc/profiles/per-user/kidskoding/bin/clang++", "-c", "-Qunused-arguments", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-Wall", "-Wextra", "-Wpedantic", "-O3", "-std=c++20", "-Iinclude", "-DNDEBUG", "-o", "build/.objs/aoc22/linux/x86_64/release/src/prob03.cpp.o", "src/prob03.cpp"],
+  "file": "src/prob03.cpp"
+},
+{
+  "directory": "/home/kidskoding/uiuc/aoc/aoc22",
+  "arguments": ["/etc/profiles/per-user/kidskoding/bin/clang++", "-c", "-Qunused-arguments", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-Wall", "-Wextra", "-Wpedantic", "-O3", "-std=c++20", "-Iinclude", "-DNDEBUG", "-o", "build/.objs/aoc22/linux/x86_64/release/src/prob04.cpp.o", "src/prob04.cpp"],
+  "file": "src/prob04.cpp"
+},
+{
+  "directory": "/home/kidskoding/uiuc/aoc/aoc22",
+  "arguments": ["/etc/profiles/per-user/kidskoding/bin/clang++", "-c", "-Qunused-arguments", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-Wall", "-Wextra", "-Wpedantic", "-O3", "-std=c++20", "-Iinclude", "-DNDEBUG", "-o", "build/.objs/aoc22/linux/x86_64/release/src/prob05.cpp.o", "src/prob05.cpp"],
+  "file": "src/prob05.cpp"
+},
+{
+  "directory": "/home/kidskoding/uiuc/aoc/aoc22",
+  "arguments": ["/etc/profiles/per-user/kidskoding/bin/clang++", "-c", "-Qunused-arguments", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-Wall", "-Wextra", "-Wpedantic", "-O3", "-std=c++20", "-Iinclude", "-DNDEBUG", "-o", "build/.objs/aoc22/linux/x86_64/release/src/prob06.cpp.o", "src/prob06.cpp"],
+  "file": "src/prob06.cpp"
+},
+{
+  "directory": "/home/kidskoding/uiuc/aoc/aoc22",
+  "arguments": ["/etc/profiles/per-user/kidskoding/bin/clang++", "-c", "-Qunused-arguments", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-Wall", "-Wextra", "-Wpedantic", "-O3", "-std=c++20", "-Iinclude", "-DNDEBUG", "-o", "build/.objs/aoc22/linux/x86_64/release/src/prob07.cpp.o", "src/prob07.cpp"],
+  "file": "src/prob07.cpp"
+},
+{
+  "directory": "/home/kidskoding/uiuc/aoc/aoc22",
+  "arguments": ["/etc/profiles/per-user/kidskoding/bin/clang++", "-c", "-Qunused-arguments", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-Wall", "-Wextra", "-Wpedantic", "-O3", "-std=c++20", "-Iinclude", "-DNDEBUG", "-o", "build/.objs/aoc22/linux/x86_64/release/src/prob11.cpp.o", "src/prob11.cpp"],
+  "file": "src/prob11.cpp"
+},
+{
+  "directory": "/home/kidskoding/uiuc/aoc/aoc22",
+  "arguments": ["/etc/profiles/per-user/kidskoding/bin/clang++", "-c", "-Qunused-arguments", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-Wall", "-Wextra", "-Wpedantic", "-O3", "-std=c++20", "-Iinclude", "-DNDEBUG", "-o", "build/.objs/aoc22/linux/x86_64/release/src/prob08.cpp.o", "src/prob08.cpp"],
+  "file": "src/prob08.cpp"
+},
+{
+  "directory": "/home/kidskoding/uiuc/aoc/aoc22",
+  "arguments": ["/etc/profiles/per-user/kidskoding/bin/clang++", "-c", "-Qunused-arguments", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-Wall", "-Wextra", "-Wpedantic", "-O3", "-std=c++20", "-Iinclude", "-DNDEBUG", "-o", "build/.objs/aoc22/linux/x86_64/release/src/prob00.cpp.o", "src/prob00.cpp"],
+  "file": "src/prob00.cpp"
+}]

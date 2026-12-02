@@ -1,14 +1,22 @@
-#include "prob00.h"
-
+#include <algorithm>
 #include <fstream>
-#include <iostream>
+#include <ranges>
 #include <string>
 
-void sampleProblem() {
-    std::fstream fs("./input/prob00.txt");
-    while(fs.good()) {
-        std::string line;
-        std::getline(fs, line);
-        std::cout << line << '\n';
-    }
+#include "prob00.h"
+
+int prob00_1() {
+    std::ifstream fs("./input/prob00.txt");
+    return std::ranges::count_if(std::views::istream<std::string>(fs), [](const std::string& w) {
+        return !w.ends_with('s');
+    });
+}
+
+int prob00_2() {
+    std::ifstream fs("./input/prob00.txt");
+    return std::ranges::count_if(std::views::istream<std::string>(fs), [](const std::string& w) {
+        if(w == "christmas") return true;
+        if(w == "snowmen") return false;
+        return !w.ends_with('s');
+    });
 }

@@ -1,9 +1,11 @@
 #include "prob02.h"
 
 #include <fstream>
+#include <string>
 #include <unordered_map>
+#include <utility>
 
-int part1() {
+int prob02_1() {
 		std::fstream fs("./input/prob02.txt");
 
 		std::unordered_map<char, int> scores;
@@ -37,7 +39,7 @@ int part1() {
 		return score;
 }
 
-int part2() {
+int prob02_2() {
 		std::fstream fs("./input/prob02.txt");
 
 		std::unordered_map<char, int> scores;

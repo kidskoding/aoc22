@@ -3,7 +3,7 @@
 
 #include <string>
 
-std::string part1();
-std::string part2();
+std::string prob05_1();
+std::string prob05_2();
 
 #endif // PROB05_H

@@ -1,10 +1,11 @@
 #ifndef PROB08_H
 #define PROB08_H
 
+#include <cstddef>
 #include <vector>
 
-int part1();
-int part2();
+int prob08_1();
+int prob08_2();
 
 bool isAtEdge(size_t r, size_t c, const std::vector<std::vector<int>>& grid);
 bool isVisible(size_t rowIdx, size_t colIdx, std::vector<std::vector<int>>& vec);

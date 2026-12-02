@@ -3,8 +3,8 @@
 
 #include <set>
 
-int part1();
-int part2();
+int prob03_1();
+int prob03_2();
 
 char commonChar(std::set<char> one, std::set<char> two, std::set<char> three);
 int helper(char c);

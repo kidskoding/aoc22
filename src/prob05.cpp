@@ -3,9 +3,10 @@
 #include <fstream>
 #include <sstream>
 #include <stack>
+#include <string>
 #include <vector>
 
-std::string part1() {
+std::string prob05_1() {
     std::fstream fs("./input/prob05.txt");
     std::vector<std::string> lines;
     while(fs.good()) {
@@ -78,7 +79,7 @@ std::string part1() {
     return res;
 }
 
-std::string part2() {
+std::string prob05_2() {
     std::fstream fs("./input/prob05.txt");
     std::vector<std::string> lines;
     while(fs.good()) {

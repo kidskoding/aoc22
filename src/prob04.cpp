@@ -1,10 +1,12 @@
 #include "prob04.h"
 
+#include <cstddef>
 #include <fstream>
 #include <sstream>
 #include <string>
+#include <vector>
 
-int part1() {
+int prob04_1() {
     std::fstream fs("./input/prob04.txt");
     std::vector<std::string> parts;
     int overlappingPairs = 0;
@@ -41,7 +43,7 @@ int part1() {
     return overlappingPairs;
 }
 
-int part2() {
+int prob04_2() {
     std::fstream fs("./input/prob04.txt");
     std::vector<std::string> parts;
     int overlappingPairs = 0;

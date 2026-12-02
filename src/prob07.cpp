@@ -3,11 +3,10 @@
 #include <iostream>
 #include <set>
 #include <stack>
-#include <utility>
 #include <map>
 #include <string>
 
-void part1() {
+void prob07_1() {
     std::fstream fs("./input/prob07.txt");
     std::stack<std::string> path;
     std::map<std::string, std::set<std::string>> families;

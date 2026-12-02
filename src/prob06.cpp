@@ -1,8 +1,9 @@
 #include "prob06.h"
 #include <fstream>
 #include <set>
+#include <string>
 
-int part1() {
+int prob06_1() {
     std::fstream fs("./input/prob06.txt");
     std::string line;
     std::getline(fs, line);
@@ -16,7 +17,7 @@ int part1() {
     return 0;
 }
 
-int part2() {
+int prob06_2() {
     std::fstream fs("./input/prob06.txt");
     std::string line;
     std::getline(fs, line);

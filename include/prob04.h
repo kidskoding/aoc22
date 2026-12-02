@@ -3,8 +3,8 @@
 
 #include <string>
 
-int part1();
-int part2();
+int prob04_1();
+int prob04_2();
 
 void parseRangeNumerical(const std::string& rangeStr, int& start, int& end);
 

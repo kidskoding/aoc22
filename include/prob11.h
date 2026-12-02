@@ -1,7 +1,7 @@
 #ifndef PROB11_H
 #define PROB11_H
 
-int part1();
-int part2();
+int prob11_1();
+int prob11_2();
 
 #endif // PROB11_H

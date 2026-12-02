@@ -2,10 +2,11 @@
 
 #include <algorithm>
 #include <fstream>
+#include <functional>
 #include <string>
 #include <vector>
 
-int part1() {
+int prob01_1() {
 	std::vector<int> calories;
 	std::fstream fs("./input/prob01.txt");
 
@@ -23,7 +24,7 @@ int part1() {
 	return *std::max_element(calories.begin(), calories.end());
 }
 
-int part2() {
+int prob01_2() {
 	std::vector<int> calories;
 	std::fstream fs("./input/prob01.txt");
 
