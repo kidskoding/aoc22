@@ -1,53 +1,62 @@
-#include "prob07.h"
+#include "prob07.hpp"
+
 #include <fstream>
-#include <iostream>
-#include <set>
-#include <stack>
-#include <map>
+#include <queue>
 #include <string>
+#include <vector>
 
-void prob07_1() {
-    std::fstream fs("./input/prob07.txt");
-    std::stack<std::string> path;
-    std::map<std::string, std::set<std::string>> families;
-    std::map<std::string, int> sizes;
-    std::string line;
-    std::string bufferedLine;
-    
-    std::getline(fs, line);
-    path.push("/");
+long long prob07_1() {
+    std::ifstream fs("./input/prob07.txt");
+    std::string first_line;
+    std::getline(fs, first_line);
 
-    while(true) {
-        if(!bufferedLine.empty()) {
-            line = bufferedLine;
-            bufferedLine.clear();
-        } else if(!std::getline(fs, line)) {
-            break;
-        }
-
-        if(line == "$ cd .." && !path.empty()) {
-            path.pop();
-            continue;
-        }
+    TreeNode* node = new TreeNode(0);
+    TreeNode* root = node;
+    while(fs.good()) {
+        std::string line;
+        std::getline(fs, line);
         
-        if(line.substr(0, 4) == "$ cd") {
-            path.push(line.substr(5));
-            continue;
-        }
-        
-        if(line.substr(0, 4) == "$ ls") {
-            std::string contents;
-            while(std::getline(fs, contents)) {
-                if(contents[0] == '$') {
-                    bufferedLine = contents;
-                    break;
+        if(line.empty() || line.substr(0, 4) == "$ ls") { continue; }
+        else if(line.substr(0, 4) == "$ cd") {
+            std::string dir = line.substr(5);
+            if(dir == "..") {
+                node = node->parent;
+                continue;
+            }
+
+            TreeNode* newNode = new TreeNode(0);
+            node->children.push_back(newNode);
+            newNode->parent = node;
+            node = newNode;
+        } else {
+            if(line.substr(0, 3) != "dir") {
+                long long fileSize = std::stoll(line.substr(0, line.find(" ")));
+                
+                TreeNode* curr = node;
+                while(curr != nullptr) {
+                    curr->size += fileSize;
+                    curr = curr->parent;
                 }
             }
         }
     }
 
-    while(!path.empty()) {
-        std::cout << path.top() << std::endl;
-        path.pop();
+    const int MAX_SIZE = 100000;
+    int sum = 0; 
+    std::queue<TreeNode*> q;
+    q.push(root);
+    while(!q.empty()) {
+        const TreeNode* curr = q.front();
+        q.pop();
+
+        if(curr->size <= MAX_SIZE) {
+            sum += curr->size;
+        }
+
+        for(TreeNode* child : curr->children) {
+            if(child) { q.push(child); }
+        }
     }
+
+    return sum;
 }

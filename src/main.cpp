@@ -7,6 +7,7 @@
 // #include "prob04.h"
 // #include "prob05.h"
 // #include "prob06.h"
+#include "prob07.hpp"
 // #include "prob08.h"
 // #include "prob10.h"
 #include "prob11.h"
@@ -33,6 +34,7 @@ int main() {
     // std::cout << "Problem 6.1: " << prob06_1() << '\n';
     // std::cout << "Problem 6.2: " << prob06_2() << '\n';
 
+    std::cout << "Problem 7.1: " << prob07_1() << '\n';
     // std::cout << "Problem 8.1: " << prob08_1() << std::endl;
     // std::cout << "Problem 8.2: " << prob08_2() << std::endl;
 
